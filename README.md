@@ -52,7 +52,10 @@ Other interests include offline-first apps, blockchain, cryptographic hashing an
 ## <img src="./assets/activity.gif" width="29" alt=""> GitHub activity
 
 <a href="https://github.com/mohammadsameem?tab=overview">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mohammadsameem&amp;bg_color=15152f&amp;color=d4c6ff&amp;line=7ceae0&amp;point=ff98b4&amp;area=true&amp;area_color=7652ba&amp;hide_border=true&amp;hide_title=true&amp;radius=12" alt="Sameem’s recent GitHub contributions">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://gh-heat.anishroy.com/api/mohammadsameem/svg?theme=green&amp;darkMode=true">
+    <img width="100%" src="https://gh-heat.anishroy.com/api/mohammadsameem/svg?theme=green&amp;mode=auto" alt="Sameem’s GitHub contribution calendar for the past year">
+  </picture>
 </a>
 
 <details>
