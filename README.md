@@ -9,7 +9,7 @@
   <a href="https://www.instagram.com/muhhammedsameem/"><img src="./assets/instagram.png" width="135" alt="Instagram"></a>
 </p>
 
-Hi, I’m **Sameem**, a computer science student. I taught myself full-stack development on YouTube in 2022. Now I’m training a **small language model in PyTorch** and building an **operating system in Rust**, both from scratch.
+I’m **Sameem**. My favorite way to understand a system is to build it from scratch. Right now, I’m training a **small language model in PyTorch** and writing an **operating system in Rust**.
 
 > **What fits in 8 GB of VRAM?** I’m exploring quantization and model compression to run deep learning models locally. If you’ve tried this on similar hardware, I’d love to compare notes.
 
