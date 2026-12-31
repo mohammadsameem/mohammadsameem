@@ -4,7 +4,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://github.com/mohammadsameem?tab=repositories"><img src="./assets/github.png" width="125" alt="All projects"></a>&nbsp;
+  <a href="https://mohamedsameem.tech/"><img src="./assets/website.png" width="115" alt="Website — mohamedsameem.tech"></a>&nbsp;
   <a href="https://www.linkedin.com/in/mohamed-sameem-239792375/"><img src="./assets/linkedin.png" width="125" alt="LinkedIn"></a>&nbsp;
   <a href="https://www.instagram.com/muhhammedsameem/"><img src="./assets/instagram.png" width="135" alt="Instagram"></a>
 </p>
